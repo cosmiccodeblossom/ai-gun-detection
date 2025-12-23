@@ -1,0 +1,6 @@
+
+config.json
+gun.v1i.yolov8.zip
+data/
+__pycache__/
+.env
