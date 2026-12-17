@@ -4,3 +4,25 @@ gun.v1i.yolov8.zip
 data/
 __pycache__/
 .env
+# Private location information
+location.txt
+
+# Alert records
+alerts/
+alerts_log.txt
+
+# Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+
+# Private configuration
+config.json
+.env
+
+# Camera recordings and images
+*.mp4
+*.avi
